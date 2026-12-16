@@ -1,0 +1,6 @@
+NEOX Premium — revisi sumber website
+1. Cadangkan repository. Salin isi ZIP ke root repository, pertahankan file verifikasi Google dan aset lain yang sah.
+2. Isi testimoni/manifest.json dengan nama file foto yang telah mendapat izin dan disamarkan, contoh ["ulasan1.jpg"]. Salin foto terkait ke folder testimoni. Jangan gunakan ulasan fiktif.
+3. Sebelum menerima pembayaran, pastikan izin distribusi setiap paket dan hapus produk yang tidak diizinkan. Isi harga, durasi, metode aktivasi, identitas toko, praktik privasi aktual, garansi dan refund yang benar. Halaman informasi saat ini belum memuat kebijakan final karena data tersebut tidak diberikan.
+4. Uji deployment, semua halaman, WhatsApp, dan galeri. Periksa juga aset/konfigurasi yang tidak disertakan dalam unggahan.
+5. Ajukan peninjauan Google hanya setelah penyebab masalah benar-benar diperbaiki. Tidak ada jaminan peringatan dihapus.

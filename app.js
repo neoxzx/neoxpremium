@@ -11,7 +11,7 @@ const products=[
   "adobe sxpres",
   "logos/adobe-express.svg",
   "adobe.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/60/04/fc6004de-2ed5-9f0a-3f0e-2bf09bbcf883/AppIconSpark-0-1x_U007emarketing-0-8-0-0-85-220-0.png/180x180bb.png"
+  ""
  ],
  [
   "Alight Motion",
@@ -22,7 +22,7 @@ const products=[
   "",
   "logos/alight-motion.svg",
   "alightmotion.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/cf/f1/16cff12f-081a-f4e7-6521-f66e684827f4/Placeholder.mill/180x180bb.png"
+  ""
  ],
  [
   "Apple Music",
@@ -44,7 +44,7 @@ const products=[
   "",
   "logos/beautyplus.svg",
   "beautyplus.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/cf/28/c5cf289a-7b8f-679e-0615-6521fc20f596/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/180x180bb.png"
+  ""
  ],
  [
   "Blackbox AI",
@@ -55,7 +55,7 @@ const products=[
   "",
   "logos/blackbox-ai.svg",
   "blackbox.ai",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/29/0c/d3290c48-3527-748f-8594-7be385b11dba/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png"
+  ""
  ],
  [
   "Brainly",
@@ -66,7 +66,7 @@ const products=[
   "",
   "logos/brainly.svg",
   "brainly.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/df/25/9cdf2569-b6e1-0b39-a221-82b5acb229b6/BrainlyAppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png"
+  ""
  ],
  [
   "Bstation",
@@ -77,7 +77,7 @@ const products=[
   "",
   "logos/bstation.svg",
   "bilibili.tv",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/06/1d/e6061de0-5181-38bf-d35c-a37de641b65f/AppIcon-inter-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png"
+  ""
  ],
  [
   "CamScanner",
@@ -88,7 +88,7 @@ const products=[
   "",
   "logos/camscanner.svg",
   "camscanner.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/b8/87/7d/b8877d92-a960-35a5-ad33-2d4bc3ee6231/icon.png/180x180bb.png"
+  ""
  ],
  [
   "Canva Pro",
@@ -99,7 +99,7 @@ const products=[
   "",
   "logos/canva-pro.svg",
   "canva.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/22/4d/be224d15-418e-48b9-3d53-e8a17be7417d/Placeholder.mill/180x180bb.png"
+  ""
  ],
  [
   "Canva Free",
@@ -110,7 +110,7 @@ const products=[
   "",
   "logos/canva-free.svg",
   "canva.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/22/4d/be224d15-418e-48b9-3d53-e8a17be7417d/Placeholder.mill/180x180bb.png"
+  ""
  ],
  [
   "CapCut Pro",
@@ -121,7 +121,7 @@ const products=[
   "",
   "logos/capcut-pro.svg",
   "capcut.com",
-  "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Capcut-icon.svg/1280px-Capcut-icon.svg.png"
+  ""
  ],
  [
   "ChatGPT",
@@ -187,7 +187,7 @@ const products=[
   "",
   "logos/disneyplus.svg",
   "disneyplus.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/b9/62/34b9621d-a377-b2ed-ffce-835f0a29f637/App_Icon-marketing.lsr/180x180bb.png"
+  ""
  ],
  [
   "DramaBox",
@@ -198,7 +198,7 @@ const products=[
   "",
   "logos/dramabox.svg",
   "dramabox.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/e8/34/b2e834d3-e5e5-8047-f8f2-6754dda02579/Placeholder.mill/180x180bb.png"
+  ""
  ],
  [
   "Duolingo",
@@ -220,7 +220,7 @@ const products=[
   "",
   "logos/fizzo.svg",
   "fizzo.org",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/9a/8f/129a8fd1-f50a-c12c-46fc-e1a79ba5d29d/AppIcon-0-0-1x_U007emarketing-0-3-0-0-85-220.png/180x180bb.png"
+  ""
  ],
  [
   "Gamma AI",
@@ -242,7 +242,7 @@ const products=[
   "",
   "logos/gemini.svg",
   "gemini.google.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/eb/fb/04ebfb38-5dcb-babe-a092-0268a25ff40a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/180x180bb.png"
+  ""
  ],
  [
   "Getcontact",
@@ -253,7 +253,7 @@ const products=[
   "",
   "logos/getcontact.svg",
   "getcontact.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/7f/78/267f78d6-d88f-1500-f35a-ccb17a37c7f8/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/180x180bb.png"
+  ""
  ],
  [
   "Grok AI",
@@ -264,7 +264,7 @@ const products=[
   "",
   "logos/grok-ai.svg",
   "grok.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/bc/60/51bc6050-50c1-47ec-94df-9162c1c0c295/AppIcon-0-1x_U007epad-0-0-0-1-0-0-85-220-0.png/180x180bb.png"
+  ""
  ],
  [
   "HBO Max",
@@ -286,7 +286,7 @@ const products=[
   "",
   "logos/ibis-paint.svg",
   "ibispaint.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/02/e8/4d02e87e-ca32-bfec-3451-773eb64bfe80/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png"
+  ""
  ],
  [
   "iQIYI",
@@ -297,7 +297,7 @@ const products=[
   "",
   "logos/iqiyi.svg",
   "iq.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/d0/6c/9fd06ccd-1f5c-0390-8099-d3bcfe0a8deb/Placeholder.mill/180x180bb.png"
+  ""
  ],
  [
   "Kling AI",
@@ -308,7 +308,7 @@ const products=[
   "",
   "logos/kling-ai.svg",
   "klingai.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/6c/ce/446ccef2-75b8-43e2-f9de-1d2ce9383a01/AppIconKlingabroad-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png"
+  ""
  ],
  [
   "Lightroom",
@@ -319,7 +319,7 @@ const products=[
   "",
   "logos/lightroom.svg",
   "lightroom.adobe.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/ec/26/1eec26b7-147a-c922-d147-abbdc2973b7c/lr_appicon.png/180x180bb.png"
+  ""
  ],
  [
   "Loklok",
@@ -330,7 +330,7 @@ const products=[
   "",
   "logos/loklok.svg",
   "loklok.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/23/03/5223030d-ce54-97a5-6e08-3c7ec7983726/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png"
+  ""
  ],
  [
   "Mathway",
@@ -341,7 +341,7 @@ const products=[
   "",
   "logos/mathway.svg",
   "mathway.com",
-  "https://www.mathway.com/presskit/mathway_icon_rounded.png"
+  ""
  ],
  [
   "Meitu",
@@ -352,7 +352,7 @@ const products=[
   "",
   "logos/meitu.svg",
   "meitu.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/d8/69/2bd86970-c448-3115-de0d-af8d4d134c80/MTXXPro.png/180x180bb.png"
+  ""
  ],
  [
   "Melolo",
@@ -363,7 +363,7 @@ const products=[
   "",
   "logos/melolo.svg",
   "melolo.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/2f/99/f62f993a-1b24-fc8c-9f5a-7f25c71087ab/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/180x180bb.png"
+  ""
  ],
  [
   "Netflix",
@@ -385,7 +385,7 @@ const products=[
   "",
   "logos/perplexity.svg",
   "perplexity.ai",
-  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/63/0f/ea630f5f-6c18-c93e-b132-723069477de8/Placeholder.mill/180x180bb.png"
+  ""
  ],
  [
   "Picsart",
@@ -396,7 +396,7 @@ const products=[
   "",
   "logos/picsart.svg",
   "picsart.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/e7/47/c0/e747c014-4e96-1c68-7ab2-26c9f068fbd2/AppIcon-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/180x180bb.png"
+  ""
  ],
  [
   "Prime Video",
@@ -407,7 +407,7 @@ const products=[
   "prime vidio",
   "logos/prime-video.svg",
   "primevideo.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/5e/df/cd5edf4d-3fc5-a41b-3f09-2843378cee54/Placeholder.mill/180x180bb.png"
+  ""
  ],
  [
   "RCTI+",
@@ -418,7 +418,7 @@ const products=[
   "",
   "logos/rctiplus.svg",
   "rctiplus.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/1e/31/821e31b8-3910-b0a9-9a2a-a5cc6de5dde2/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/180x180bb.png"
+  ""
  ],
  [
   "Remini",
@@ -440,7 +440,7 @@ const products=[
   "",
   "logos/scribd.svg",
   "scribd.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/5e/d2/565ed26c-da92-cd35-ad0e-66904bc2858c/Placeholder.mill/180x180bb.png"
+  ""
  ],
  [
   "ShortMax",
@@ -451,7 +451,7 @@ const products=[
   "",
   "logos/shortmax.svg",
   "shortmax.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/0e/ca/6b0eca6a-22da-92d3-729a-6bbe0bd0ca4d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png"
+  ""
  ],
  [
   "Spotify Premium",
@@ -462,7 +462,7 @@ const products=[
   "",
   "logos/spotify-premium.svg",
   "spotify.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/6f/ff/a76fff08-4ee7-a85e-fa75-160149936ff8/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/180x180bb.png"
+  ""
  ],
  [
   "Telegram",
@@ -473,7 +473,7 @@ const products=[
   "",
   "logos/telegram.svg",
   "telegram.org",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/7b/e2/9f7be203-d819-9ca9-b0ca-28591f0741c3/AppIcon-0-0-85-220-0-0-4-0-2x-sRGB.png/180x180bb.png"
+  ""
  ],
  [
   "Turnitin",
@@ -495,7 +495,7 @@ const products=[
   "",
   "logos/vidio.svg",
   "vidio.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/b4/96/efb496bc-3c4d-1372-01e9-b1ddca5db6b3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png"
+  ""
  ],
  [
   "Vision+",
@@ -506,7 +506,7 @@ const products=[
   "",
   "logos/visionplus.svg",
   "visionplus.id",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/b9/e8/ab/b9e8ab9a-9f0f-8c2f-7db3-599c0c8424c9/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/180x180bb.png"
+  ""
  ],
  [
   "Viu",
@@ -517,7 +517,7 @@ const products=[
   "",
   "logos/viu.svg",
   "viu.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/89/55/7c8955cb-74d8-6465-dc54-9882b614d940/Placeholder.mill/180x180bb.png"
+  ""
  ],
  [
   "VSCO",
@@ -539,7 +539,7 @@ const products=[
   "",
   "logos/wattpad.svg",
   "wattpad.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/97/ef/8f97ef91-512f-a2af-5684-972d11aa1283/WattpadAppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png"
+  ""
  ],
  [
   "WeTV",
@@ -550,7 +550,7 @@ const products=[
   "",
   "logos/wetv.svg",
   "wetv.vip",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/2f/ac/262faccb-5ef7-3024-01f2-ca84baf8fdb6/App_Icon-marketing.lsr/180x180bb.png"
+  ""
  ],
  [
   "Wink",
@@ -561,7 +561,7 @@ const products=[
   "",
   "logos/wink.svg",
   "wink.meitu.com",
-  "https://corp-static.meitu.com/corp-new/1615039228.68.png?x-image-process=image%2Fformat%2Cjpg%2Fquality%2Cq_80"
+  ""
  ],
  [
   "Youku",
@@ -572,7 +572,7 @@ const products=[
   "",
   "logos/youku.svg",
   "youku.com",
-  "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/f2/14/9df2145b-4636-9481-d640-998b31697ebe/icon.png/180x180bb.png"
+  ""
  ],
  [
   "YouTube Premium",
@@ -594,7 +594,7 @@ const products=[
   "",
   "logos/zoom.svg",
   "zoom.us",
-  "https://is4-ssl.mzstatic.com/image/thumb/Purple122/v4/c4/0f/8a/c40f8a9d-b1d1-dacb-5a90-836ff1aae3dc/AppIcon-0-1x_U007emarketing-0-7-0-85-220.png/180x180bb.png"
+  ""
  ]
 ]
 const norm=v=>v.toLowerCase().replace(/[^a-z0-9+]/g,"");
@@ -607,13 +607,8 @@ if($('filters'))for(let b of $('filters').children){let yes=b.textContent===cate
 let grid=$('cards')||$('featured');grid.replaceChildren()
 for(const [name,type,mark,bg,color,alias,file,domain,src] of products){if($("featured")&&!["Netflix","Canva Pro","CapCut Pro","ChatGPT Plus","Spotify Premium","YouTube Premium"].includes(name))continue;
 if((category!=='Semua'&&category!==type)||![name,alias].some(v=>norm(v).includes(norm($('search')?.value||''))))continue
-let card=document.createElement('article');card.className='product';card.innerHTML='<div class="row"><div aria-hidden="true" class="icon" style="background:'+bg+';color:'+color+'">'+mark+'</div><div><h3>'+name+'</h3><small>'+type+'</small></div></div><button aria-label="Cek harga '+name+'">Cek harga & pesan <span>↗</span></button>';if(name==='Canva Free'){let btn=card.querySelector('button');btn.textContent='Tanya akses gratis ↗';btn.setAttribute('aria-label','Tanya akses gratis Canva Free')}card.querySelector('button').onclick=()=>openOrder(name);let icon=card.querySelector('.icon')
-let fallback=new Image();fallback.src=file;fallback.alt='';icon.replaceChildren(fallback)
-let logo=new Image();logo.alt='';logo.referrerPolicy='no-referrer';logo.loading='lazy'
-let opts=[src,'https://www.google.com/s2/favicons?sz=128&domain='+domain].filter(Boolean)
-function next(){if(opts.length)logo.src=opts.shift();else logo.remove()}
-logo.onerror=next;logo.onload=()=>{if(logo.naturalWidth<24)next();else logo.style.opacity='1'}
-logo.style.opacity='0';icon.append(logo);next();grid.append(card)}
+let card=document.createElement('article');card.className='product';card.innerHTML='<div class="row"><div aria-hidden="true" class="icon" style="background:'+bg+';color:'+color+'">'+mark+'</div><div><h3>'+name+'</h3><small>'+type+'</small></div></div><button aria-label="Tanya harga '+name+'">Tanya paket & harga <span>↗</span></button>';if(name==='Canva Free'){let btn=card.querySelector('button');btn.textContent='Tanya akses gratis ↗';btn.setAttribute('aria-label','Tanya akses gratis Canva Free')}card.querySelector('button').onclick=()=>openOrder(name);let icon=card.querySelector('.icon')
+icon.textContent=mark;grid.append(card)}
 if(! $('cards'))return; $('count').textContent=$('cards').childElementCount+' dari '+products.length+' pilihan';$('empty').hidden=!!$('cards').childElementCount}
 if($('search')){ $('search').oninput=render;$('reset').onclick=()=>{$('search').value='';category='Semua';render()}}render()}
 function update(){let text=selected==='Canva Free'?'Halo Kak, saya tertarik dengan Canva Free. Boleh jelaskan cara mengaksesnya secara gratis dan perbedaannya dengan Canva Pro? Terima kasih!':selected?'Halo Kak, saya tertarik langganan '+selected+'. Pilihan durasinya apa aja ya, Kak? Boleh sekalian info harga tiap paket dan cara aktivasinya? Terima kasih!':'Halo Kak, boleh minta daftar aplikasi yang tersedia di NEOX Premium beserta pilihan durasi langganan dan harga tiap paketnya? Terima kasih!'
@@ -622,13 +617,13 @@ function openOrder(name){selected=name;$('title').textContent=name||'Tanya admin
 $('ask').onclick=()=>openOrder('');if($('price'))$('price').onclick=$('ask').onclick;$('close').onclick=()=>$('order').close()
 
 if($('feedback')){
-  $('total').textContent=products.length
-  $('groups').textContent=new Set(products.map(item=>item[1])).size
+  if($('total'))$('total').textContent=products.length
+  if($('groups'))$('groups').textContent=new Set(products.map(item=>item[1])).size
   for(const [name] of products){
     const link=document.createElement('a')
     link.textContent=name
     link.href='katalog.html?q='+encodeURIComponent(name)
-    $('list').append(link)
+    $('list')?.append(link)
   }
   const reviews=[] // Hanya ulasan berizin dengan kolom nama, aplikasi, ulasan.
   $('blank').hidden=reviews.length>0
@@ -639,7 +634,7 @@ if($('feedback')){
     card.append(title,p)
     $('reviews').append(card)
   }
-  $('help').onclick=$('ask').onclick
+  if($('help'))$('help').onclick=$('ask').onclick
   $('feedback').onclick=()=>{
     const text='Halo NEOX Premium! Saya ingin menyampaikan ulasan tentang pesanan saya. Bagaimana caranya?'
     $('title').textContent='Kirim ulasan'
@@ -706,47 +701,12 @@ if ($('reviews')) {
       img.src = src
     })
   }
-  async function showPhotos() {
-    const dir = new URL('testimoni/',document.querySelector('script[src$="app.js"]')?.src || location.href)
-    if (location.protocol.startsWith('http')) {
-      try {
-        const response = await fetch(dir,{cache:'no-store',signal:AbortSignal.timeout(4000)})
-        if(response.ok && response.headers.get('content-type')?.includes('text/html')) {
-          const listing = new DOMParser().parseFromString(await response.text(),'text/html')
-          const files = new Set()
-          for(const a of listing.querySelectorAll('a[href]')) {
-            const url = new URL(a.getAttribute('href'),dir)
-            if(url.origin === dir.origin && url.pathname.startsWith(dir.pathname) &&
-              /^[^/]+[.](jpe?g|png|webp)$/i.test(url.pathname.slice(dir.pathname.length))) files.add(url.href)
-          }
-          for(const file of [...files].sort((a,b)=>a.localeCompare(b,'id',{numeric:true}))) await addPhoto(file)
-          if(paths.length) return
-        }
-      } catch {}
-    }
-    // Untuk file lokal atau hosting tanpa daftar folder, gunakan nama berurutan.
-    let misses = 0
-    for(let n=1; misses<3 && n<=300; n++){
-      let found = false
-      // Tujuh unggahan pertama memakai ekstensi ganda dari Windows.
-      const extensions = n <= 7 ? ['jpg.jpg','jpg','png','jpeg','webp'] : ['jpg','png','jpeg','webp','jpg.jpg']
-      for(const ext of extensions){
-        if(await addPhoto(new URL('ulasan'+n+'.'+ext,dir).href)){found=true;break}
-      }
-      misses = found ? 0 : misses+1
-    }
-  }
-  showPhotos().finally(()=>{
-    if (!paths.length && ['localhost','127.0.0.1','[::1]',''].includes(location.hostname)) {
-      for(let i=1;i<=3;i++){
-        const tile=document.createElement('div')
-        tile.className='foto-kosong'
-        tile.innerHTML='<span aria-hidden="true">＋</span>ulasan'+i+'.jpg'
-        gallery.append(tile)
-      }
-      $('blank').querySelector('p').textContent='Simpan foto yang sudah mendapat izin di folder testimoni, lalu muat ulang halaman. Contoh nama file ditampilkan di atas.'
-    }
-  })
+  // Only explicitly approved, redacted testimonial images are listed here.
+  fetch('testimoni/manifest.json').then(r=>r.ok?r.json():[]).then(async files=>{
+    if(!Array.isArray(files))return;
+    for(const file of files)if(typeof file==='string' && /^[a-zA-Z0-9_.-]+\.(jpg|jpeg|png|webp)$/i.test(file))await addPhoto('testimoni/'+encodeURIComponent(file));
+  }).catch(()=>{});
+
 }
 // NEOX — tema dan asisten katalog lokal
 ;(() => {
@@ -776,10 +736,10 @@ if ($('reviews')) {
   widget.id='nx-widget'
   widget.innerHTML=`
   <button id="nx-launch" aria-expanded="false" aria-controls="nx-panel">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h12a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3h-7l-5 3v-3a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 9h10M7 13h6"/></svg>Tanya AI
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h12a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3h-7l-5 3v-3a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 9h10M7 13h6"/></svg>Tanya asisten
   </button>
   <aside hidden id="nx-panel" aria-label="Asisten NEOX">
-    <div class="nx-head"><img src="nx.png" alt=""><div><b>NEOX AI</b><small>Asisten katalog lokal</small></div>
+    <div class="nx-head"><img src="nx.webp" alt=""><div><b>Asisten NEOX</b><small>Jawaban otomatis berbasis katalog</small></div>
       <button id="nx-clear" title="Mulai ulang chat" aria-label="Mulai ulang chat">↻</button>
       <button id="nx-hide" aria-label="Tutup chat">×</button></div>
     <div id="nx-log" role="log" aria-live="polite" aria-label="Percakapan"></div>
@@ -922,15 +882,15 @@ if ($('reviews')) {
       thanks:'Sama-sama! Kalau ada pertanyaan lain, langsung tulis di sini.',
       price:'Harga '+name+' belum tercantum di katalog. Tanyakan harga akhir dan durasi paket ke admin sebelum membayar.',
       duration:'Pilihan durasi '+name+' perlu dikonfirmasi ke admin. Tanyakan juga kapan masa aktif dimulai.',
-      stock:'Stok '+name+' belum terhubung ke chat ini. Admin bisa mengecek ketersediaan paketnya.',
-      order:'Pilih aplikasi di katalog, tekan “Cek harga & pesan”, lalu buka WhatsApp. Periksa pesan untuk admin NEOX dan tekan Kirim. Konfirmasi harga dan cara aktivasi sebelum bayar.',
+      stock:'Stok '+name+' belum terhubung ke chat ini. Tanyakan apakah paket tersedia melalui jalur yang diizinkan penyedia.',
+      order:'Pilih aplikasi di katalog, tekan “Tanya paket & harga”, lalu buka WhatsApp. Periksa pesan untuk admin NEOX dan tekan Kirim. Konfirmasi harga dan cara aktivasi sebelum bayar.',
       pay:'Tanyakan metode pembayaran yang tersedia ke admin. Pastikan nama penerima dan nominal sudah benar. Simpan bukti pembayaran.',
-      warranty:'Garansi mengikuti kesepakatan paket. Untuk klaim, hubungi admin di chat pesanan dengan nama aplikasi, tanggal pembelian, dan foto kendala yang sudah disensor.',
+      warranty:'Ketentuan garansi dan pengembalian dana harus dikonfirmasi sebelum pembayaran. Untuk klaim, hubungi admin di chat pesanan dengan nama aplikasi, tanggal pembelian, dan foto kendala yang sudah disensor.',
       activation:'Waktu aktivasi bergantung pada paket. Minta estimasi ke admin. Jika sudah membayar, lanjutkan lewat chat pesanan yang sama.',
       contact:'Gunakan tombol di bawah untuk membuka chat WhatsApp admin NEOX. Admin membalas saat tersedia.',
       review:'Ulasan pelanggan ada di bagian Testimoni pada halaman Tentang Kami.',
       privacy:'Jangan bagikan kata sandi, PIN, atau OTP. Samarkan informasi pribadi sebelum mengirim tangkapan layar.',
-      about:'Aku asisten lokal NEOX Premium. Aku membantu mencari produk dan menjelaskan alur pesanan. Aku tidak bisa mengecek transaksi.',
+      about:'Aku asisten otomatis berbasis katalog NEOX Premium. Aku membantu mencari produk dan menjelaskan alur pesanan. Aku tidak bisa mengecek transaksi.',
       catalog:'Katalog NEOX punya '+products.length+' pilihan. Coba tanya “Aplikasi untuk edit video?” atau sebutkan nama aplikasi.'
     }
     if(match&&context==='Canva Free'&&['price','duration','stock','order'].includes(intent))return bubble('Canva Free adalah pilihan gratis. Tanyakan cara mengaksesnya atau perbedaannya dengan Canva Pro.',false,[item(context)],context)
